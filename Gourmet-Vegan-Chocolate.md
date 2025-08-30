@@ -1,0 +1,1 @@
+Is dark [Chocolate Vegan](https://jpatricechocolatestudio.com/blogs/news/is-dark-chocolate-vegan)? Many vegans think that their restricted diet won’t allow them to enjoy any of the chocolate treats. However, this is not true. There are a lot of options for you guys, including dark chocolate.
